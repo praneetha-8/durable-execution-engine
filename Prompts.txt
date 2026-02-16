@@ -1,0 +1,10 @@
+AI Tool Usage Disclosure
+
+ChatGPT was used during development to:
+- Understand durable execution concepts
+- Clarify Java concurrency and SQLite thread safety
+- Debug Maven, Java packaging, and build issues
+- Improve documentation for README.md
+
+All final design decisions, implementation, and testing
+were performed and understood by me.
